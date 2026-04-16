@@ -1,0 +1,5 @@
+-- updating the project --
+
+git add --all : adds everything into a project clone as you could say
+git commit -m "Rant about stuff you want to commit"
+git push : pushes the contents to the project
